@@ -1,0 +1,43 @@
+# n = int(input())
+# try:
+#     print(100/n)
+# except:
+#     print("Cannot Divide by 0")
+# else:
+#     print("Success")
+# finally:
+#     print("Program ended")
+
+# n = input("Enter to convert into integer:")
+# try:
+#     n = int(n)
+# except Exception as e:
+#     print(e)
+# else:
+#     print("Sucesss")
+# finally:
+#     print("Program ended")
+
+# age = int(input("Enter you age:"))
+# try:
+#     if age < 18:
+#         raise ValueError("You are not eligible to open our website")
+# except:
+#     print("Error")
+# else:
+#     print("Success")
+# finally:
+#     print("Program ended")
+
+#bonus challenge
+salary = int(input("Enter Salary:"))
+
+try:
+    if salary < 0:
+        raise ValueError("Enter Valid Salary")
+except Exception as e:
+    print(e)
+else:
+    print("Success")
+finally:
+    ("Print Prgram ended")
